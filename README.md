@@ -2,6 +2,12 @@
 ### Understanding Orders, Revenue and Delivery Performance, 2024 vs 2025
 ## Executive Summary
 TacoGo is a growing taco delivery business that needed a single, interactive view of how its orders, revenue, tips and deliveries were performing across restaurants, taco types and months. Without one, the business team could not easily see where performance was strong, where it was slipping, or which restaurants and delivery operations needed attention. This project uses two years of order data (1,000 orders) to build a Power BI dashboard that answers those questions.
+<p align="center">
+  <img src="https://github.com/Arryke/Tacogo-Delivery-Performance-Dashboard/blob/main/Dashboard%20snapshot.jpg" alt="">
+</p>
+
+**Sources:** 
+[Dashboard Report](https://app.powerbi.com/links/j0udf050bL) | [Data Source](https://github.com/Rikky101/Tacogo-Delivery-Performance-Dashboard/blob/main/Taco%20Sales%20Data.xlsx)
 
 **Key findings:**
 - **Overall performance:**
@@ -26,8 +32,6 @@ Chicken Taco was the top performer overall (218 orders, $1,553.25 in revenue) bu
 **Priority actions:** 
 
 Investigate the 2025 decline, especially from June onwards, and review weaker locations such as Taco Fiesta and Taco Time Express. Also review delivery processes at La Vida Taco and Taco Time Express, and set up regular monitoring of orders, revenue, tips and delivery indicators.
-
-**Explore the dashboard:** [Click here to interact with the dashboard](https://app.powerbi.com/links/j0udf050bL)
 
 ## Overview
 TacoGo is a growing taco delivery business seeking to better understand its order and delivery performance across cities. In this project, I worked in the role of a Power BI Analyst to develop a dashboard that brings key business performance indicators together and helps the business team explore patterns in orders, taco sales, revenue, tips, and delivery operations over two years. The dashboard brings together key business performance indicators to provide an overview of orders, revenue, tips, restaurant performance, taco preferences, and delivery operations. The project turns sales and operational data into an interactive reporting solution. Through KPI cards, charts, comparative visuals, and filters, the dashboard allows users to explore performance across restaurants, years, taco types, and months. It is intended to support a clearer understanding of business trends and areas that may require further investigation.
@@ -137,7 +141,6 @@ Year-on-year comparisons revealed declines across all taco categories. Beef Taco
 <p align="center">
   <img src="https://github.com/Rikky101/Tacogo-Delivery-Performance-Dashboard/blob/main/Tacotype_Distribution.png" alt="">
 </p>
-
 
 Dashboard: [Click here to interact with the dashboard](https://app.powerbi.com/links/j0udf050bL) 
 
