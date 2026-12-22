@@ -1,4 +1,34 @@
 # TacoGo Delivery Performance Dashboard
+### Understanding Orders, Revenue and Delivery Performance, 2024 vs 2025
+## Executive Summary
+TacoGo is a growing taco delivery business that needed a single, interactive view of how its orders, revenue, tips and deliveries were performing across restaurants, taco types and months. Without one, the business team could not easily see where performance was strong, where it was slipping, or which restaurants and delivery operations needed attention. This project uses two years of order data (1,000 orders) to build a Power BI dashboard that answers those questions.
+
+**Key findings:**
+- **Overall performance:**
+
+TacoGo recorded 1,000 orders, $6,908.25 in revenue and $1,806.11 in tips across the two years. In 2025, orders fell by 56.7%, revenue by 56.4% and tips by 54.4%, while average delivery duration improved slightly (1.0%) and average delivery distance rose marginally (0.7%).
+- **The decline was broad:**
+  
+Every restaurant and every taco type recorded year-on-year declines. The Taco Stand held up best (orders down 35.9%), while Taco Time Express had the largest drop in orders (68.1%) and Taco Fiesta the largest drops in revenue (70.6%) and tips (70.2%).
+- **Restaurant performance:**
+  
+Urban Tacos led on orders (117) and revenue ($794.50), Grande Tacos led on tips ($205.75), and El Taco Loco recorded the lowest orders (85), revenue ($574.00) and tips ($152.50).
+- **Delivery operations:**
+  
+La Vida Taco had the shortest average delivery duration (47.05 minutes) and The Taco Stand the longest (53.56 minutes). However, La Vida Taco's duration increased by 19.8% year on year, and Taco Time Express recorded the largest increase in average distance (14.0%).
+- **Monthly pattern:**
+  
+In 2024, March was the strongest month (72 orders, $502.00). In 2025, January led (60 orders, $386.25), but performance dropped sharply from June onwards, with only three orders ($25.75) in June.
+- **Taco performance:**
+  
+Chicken Taco was the top performer overall (218 orders, $1,553.25 in revenue) but also had the largest declines in orders (60.3%) and revenue (60.4%). Large tacos generated more revenue ($3,871.00) than Regular tacos ($3,037.25) despite slightly fewer orders.
+
+**Priority actions:** 
+
+Investigate the 2025 decline, especially from June onwards, and review weaker locations such as Taco Fiesta and Taco Time Express. Also review delivery processes at La Vida Taco and Taco Time Express, and set up regular monitoring of orders, revenue, tips and delivery indicators.
+
+**Explore the dashboard:** [Click here to interact with the dashboard](https://app.powerbi.com/links/j0udf050bL)
+
 ## Overview
 TacoGo is a growing taco delivery business seeking to better understand its order and delivery performance across cities. In this project, I worked in the role of a Power BI Analyst to develop a dashboard that brings key business performance indicators together and helps the business team explore patterns in orders, taco sales, revenue, tips, and delivery operations over two years. The dashboard brings together key business performance indicators to provide an overview of orders, revenue, tips, restaurant performance, taco preferences, and delivery operations. The project turns sales and operational data into an interactive reporting solution. Through KPI cards, charts, comparative visuals, and filters, the dashboard allows users to explore performance across restaurants, years, taco types, and months. It is intended to support a clearer understanding of business trends and areas that may require further investigation.
 
