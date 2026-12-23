@@ -3,11 +3,11 @@
 ## Executive Summary
 TacoGo is a growing taco delivery business that needed a single, interactive view of how its orders, revenue, tips and deliveries were performing across restaurants, taco types and months. Without one, the business team could not easily see where performance was strong, where it was slipping, or which restaurants and delivery operations needed attention. This project uses two years of order data (1,000 orders) to build a Power BI dashboard that answers those questions.
 <p align="center">
-  <img src="https://github.com/Arryke/Tacogo-Delivery-Performance-Dashboard/blob/main/Dashboard%20snapshot.jpg" alt="">
+  <img src="https://github.com/Arryke/Tacogo-Delivery-Performance-Dashboard/blob/main/Dashboard_Snapshot.png" alt="">
 </p>
 
 **Sources:** 
-[Dashboard Report](https://app.powerbi.com/links/j0udf050bL) | [Data Source](https://github.com/Rikky101/Tacogo-Delivery-Performance-Dashboard/blob/main/Taco%20Sales%20Data.xlsx)
+[Dashboard Report](https://github.com/Arryke/Tacogo-Delivery-Performance-Dashboard/blob/main/Tacogo%20Project.pbix) | [Data Source](https://github.com/Rikky101/Tacogo-Delivery-Performance-Dashboard/blob/main/Taco%20Sales%20Data.xlsx)
 
 **Key findings:**
 - **Overall performance:**
@@ -132,17 +132,17 @@ Year-on-year comparisons showed declines across all restaurants. The Taco Stand 
 3.	Monthly Revenue and Order Pattern: In 2024, March recorded the highest monthly orders (72) and revenue ($502.00), while February recorded the lowest orders (44) and revenue ($310.25). In 2025, January led with 60 orders and $386.25 in revenue, whereas June recorded the lowest performance, with only three orders and $25.75 in revenue. Overall, 2025 experienced a substantial decline in monthly orders and revenue, particularly from June onwards, compared with the corresponding months in 2024.
    
 <p align="center">
-  <img src="https://github.com/Rikky101/Tacogo-Delivery-Performance-Dashboard/blob/main/Total_Revenue_and_Orders_by_Month.png" alt="">
+  <img src="https://github.com/Arryke/Tacogo-Delivery-Performance-Dashboard/blob/main/Total%20Orders%20%26%20revenue%20by%20Month.png" alt="">
 </p>     
   	
 4.	Taco Performance: Chicken Taco was the strongest overall performer, recording 218 orders, $1,553.25 in revenue, and $412.14 in tips. Beef Taco recorded the lowest performance across these indicators, with 182 orders, $1,197.75 in revenue, and $309.83 in tips.
 Year-on-year comparisons revealed declines across all taco categories. Beef Taco demonstrated the strongest relative performance in orders and revenue, with declines of 49.6% and 46.0%, respectively, while Veggie Taco recorded the smallest decline in tips (49.0%). Chicken Taco experienced the largest declines in orders (60.3%) and revenue (60.4%), while Pork Taco recorded the largest decline in tips (57.1%). By size, Large tacos generated higher revenue ($3,871.00) than Regular tacos ($3,037.25), despite recording slightly fewer orders.
 
 <p align="center">
-  <img src="https://github.com/Rikky101/Tacogo-Delivery-Performance-Dashboard/blob/main/Tacotype_Distribution.png" alt="">
+  <img src="https://github.com/Arryke/Tacogo-Delivery-Performance-Dashboard/blob/main/Taco%20type%20Distribution%20by%20Orders.png" alt="">
 </p>
 
-Dashboard: [Click here to interact with the dashboard](https://app.powerbi.com/links/j0udf050bL) 
+Dashboard: [Click here to interact with the dashboard](https://github.com/Arryke/Tacogo-Delivery-Performance-Dashboard/blob/main/Tacogo%20Project.pbix) 
 
 ## Recommendation:
 Based on the findings, the following recommendations are proposed:
