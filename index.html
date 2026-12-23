@@ -2,483 +2,538 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tacogo Delivery</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tacogo Delivery</title>
 
-<style>
-* {
-  box-sizing: border-box;
-}
+  <style>
+    * {
+      box-sizing: border-box;
+    }
 
-body {
-  margin: 0;
-  background: white;
-  color: #302630;
-  font: 16px/1.7 system-ui, sans-serif;
-}
+    body {
+      margin: 0;
+      background: white;
+      color: #302630;
+      font: 16px/1.7 system-ui, sans-serif;
+    }
 
-header, main, footer {
-  max-width: 1120px;
-  margin: auto;
-  padding: 24px clamp(18px, 5vw, 56px);
-}
+    header, main, footer {
+      max-width: 1120px;
+      margin: auto;
+      padding: 24px clamp(18px, 5vw, 56px);
+    }
 
-header {
-  border-top: 6px solid #a52c62;
-  border-bottom: 1px solid #ead7e0;
-}
+    header {
+      border-top: 6px solid #a52c62;
+      border-bottom: 1px solid #ead7e0;
+    }
 
-h1, h2, h3, strong {
-  color: #65203f;
-}
+    h1, h2, h3, strong {
+      color: #65203f;
+    }
 
-h1 {
-  font-size: clamp(2.5rem, 7vw, 5rem);
-  line-height: 1.05;
-  letter-spacing: -.05em;
-  margin: 10px 0;
-}
+    h1 {
+      font-size: clamp(2.5rem, 7vw, 5rem);
+      line-height: 1.05;
+      letter-spacing: -.05em;
+      margin: 10px 0;
+    }
 
-h2 {
-  border-left: 4px solid #a52c62;
-  padding-left: 12px;
-  line-height: 1.25;
-}
+    h2 {
+      border-left: 4px solid #a52c62;
+      padding-left: 12px;
+      line-height: 1.25;
+    }
 
-h3 {
-  color: #a52c62;
-}
+    h3 {
+      color: #a52c62;
+    }
 
-.subtitle {
-  font-size: 1.3rem;
-  color: #685762;
-}
+    .subtitle {
+      font-size: 1.3rem;
+      color: #685762;
+    }
 
-.tag {
-  display: inline-block;
-  background: #fce8f1;
-  color: #a52c62;
-  padding: 4px 12px;
-  border-radius: 20px;
-  font-size: .8rem;
-  font-weight: 700;
-}
+    .tag {
+      display: inline-block;
+      background: #fce8f1;
+      color: #a52c62;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: .8rem;
+      font-weight: 700;
+    }
 
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 20px;
-}
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 20px;
+    }
 
-nav a {
-  background: white;
-  border: 1px solid #ead7e0;
-  border-radius: 8px;
-  padding: 7px 13px;
-  text-decoration: none;
-  font-weight: 600;
-  color: #a52c62;
-}
+    nav a {
+      background: white;
+      border: 1px solid #ead7e0;
+      border-radius: 8px;
+      padding: 7px 13px;
+      text-decoration: none;
+      font-weight: 600;
+      color: #a52c62;
+    }
 
-nav a.selected {
-  background: #a52c62;
-  color: white;
-}
+    nav a.selected {
+      background: #a52c62;
+      color: white;
+    }
 
-section {
-  padding: 25px 0;
-  border-bottom: 1px solid #ead7e0;
-  scroll-margin-top: 12px;
-}
+    section {
+      padding: 25px 0;
+      border-bottom: 1px solid #ead7e0;
+      scroll-margin-top: 12px;
+    }
 
-a {
-  color: #a52c62;
-}
+    a {
+      color: #a52c62;
+    }
 
-figure {
-  margin: 20px 0;
-  padding: 12px;
-  border: 1px solid #ead7e0;
-  border-radius: 12px;
-}
+    figure {
+      margin: 20px 0;
+      padding: 12px;
+      border: 1px solid #ead7e0;
+      border-radius: 12px;
+    }
 
-figcaption {
-  font-weight: 600;
-  color: #65203f;
-}
+    figcaption {
+      font-weight: 600;
+      color: #65203f;
+    }
 
-img {
-  display: block;
-  width: 100%;
-  height: auto;
-  object-fit: contain;
-  margin-top: 10px;
-}
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      margin-top: 10px;
+    }
 
-.insight {
-  background: #fff7fa;
-  border-left: 4px solid #a52c62;
-  padding: 16px;
-  margin: 20px 0;
-}
+    .insight {
+      background: #fff7fa;
+      border-left: 4px solid #a52c62;
+      padding: 16px;
+      margin: 20px 0;
+    }
 
-.report {
-  display: inline-block;
-  background: #a52c62;
-  color: white;
-  padding: 10px 16px;
-  border-radius: 8px;
-  text-decoration: none;
-  font-weight: 600;
-  margin: 6px 8px 6px 0;
-}
+    .btn {
+      display: inline-block;
+      background: #a52c62;
+      color: white;
+      padding: 10px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      margin: 6px 8px 6px 0;
+    }
 
-.report.secondary {
-  background: white;
-  color: #a52c62;
-  border: 1px solid #a52c62;
-}
+    .btn:hover {
+      background: #65203f;
+      color: white;
+    }
 
-footer {
-  color: #685762;
-}
+    .secondary {
+      background: white;
+      color: #a52c62;
+      border: 1px solid #a52c62;
+    }
 
-li {
-  margin-bottom: 8px;
-}
-</style>
+    footer {
+      color: #685762;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+  </style>
 </head>
 
 <body>
 
-<header>
-  <h1>Tacogo Delivery</h1>
-
-  <p class="subtitle">
-    Understanding Orders, Revenue and Delivery Performance, 2024 vs 2025
-  </p>
-
-  <span class="tag">POWER BI · BUSINESS ANALYTICS</span>
-
-  <nav aria-label="Project navigation">
-    <a href="#summary">Executive Summary</a>
-    <a href="#overview">Overview</a>
-    <a href="#scope">Project Scope</a>
-    <a href="#method">Method</a>
-    <a href="#findings">Findings</a>
-    <a href="#recommendations">Recommendations</a>
-    <a href="#conclusion">Conclusion</a>
-  </nav>
-</header>
-
-<main>
-
-<!-- EXECUTIVE SUMMARY -->
-<section id="summary">
-
-  <h2>Executive Summary</h2>
-
-  <p>
-    TacoGo needed a single, interactive view of its orders, revenue,
-    tips and delivery performance across restaurants, taco types
-    and months. This project uses two years of order data covering
-    1,000 orders to build a Power BI dashboard.
-  </p>
-
-  <figure>
-    <figcaption>
-      Dashboard Preview — TacoGo Delivery Performance Dashboard
-    </figcaption>
-
-    <img
-      src="https://raw.githubusercontent.com/Arryke/Tacogo-Delivery-Performance-Dashboard/main/Dashboard%20snapshot.jpg"
-      alt="TacoGo dashboard snapshot">
-  </figure>
-
-  <a
-    class="report"
-    href="https://app.powerbi.com/links/j0udf050bL"
-    target="_blank"
-    rel="noopener">
-    Interact with the Power BI Dashboard
-  </a>
-
-  <a
-    class="report secondary"
-    href="https://raw.githubusercontent.com/Arryke/Tacogo-Delivery-Performance-Dashboard/main/Taco%20Sales%20Data.xlsx"
-    download>
-    Download Dataset
-  </a>
+  <header>
+    <h1>Tacogo Delivery</h1>
+
+    <p class="subtitle">
+      Understanding Orders, Revenue and Delivery Performance,
+      2024 vs 2025
+    </p>
+
+    <span class="tag">POWER BI · BUSINESS ANALYTICS</span>
+
+    <nav aria-label="Project navigation">
+      <a href="#summary">Executive Summary</a>
+      <a href="#overview">Overview</a>
+      <a href="#scope">Project Scope</a>
+      <a href="#method">Method</a>
+      <a href="#findings">Findings</a>
+      <a href="#recommendations">Recommendations</a>
+      <a href="#conclusion">Conclusion</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- EXECUTIVE SUMMARY -->
+    <section id="summary">
+
+      <h2>Executive Summary</h2>
+
+      <p>
+        TacoGo is a growing taco delivery business that needed
+        a single, interactive view of orders, revenue, tips
+        and deliveries across restaurants, taco types and
+        months. This project uses two years of order data
+        (1,000 orders) to build a Power BI dashboard.
+      </p>
+
+      <figure>
+        <img
+          src="https://raw.githubusercontent.com/Arryke/Tacogo-Delivery-Performance-Dashboard/main/Dashboard_Snapshot.png"
+          alt="Tacogo Delivery Performance Dashboard snapshot">
+        <figcaption>Dashboard Snapshot</figcaption>
+      </figure>
+
+      <!-- Power BI report download -->
+      <a
+        class="btn"
+        href="Tacogo%20Project.pbix"
+        download="Tacogo Project.pbix">
+        Download Power BI Report
+      </a>
+
+      <!-- Dataset download -->
+      <a
+        class="btn secondary"
+        href="Taco%20Sales%20Data.xlsx"
+        download="Taco Sales Data.xlsx">
+        Download Dataset
+      </a>
+
+      <h3>Key Findings</h3>
+
+      <ul>
+        <li>
+          Across both years: 1,000 orders, $6,908.25 in
+          revenue and $1,806.11 in tips. In 2025, orders
+          fell 56.7%, revenue 56.4% and tips 54.4%.
+        </li>
+
+        <li>
+          Every restaurant and taco type recorded
+          year-on-year declines.
+        </li>
+
+        <li>
+          Urban Tacos led orders and revenue;
+          Grande Tacos led tips.
+        </li>
+
+        <li>
+          La Vida Taco had the shortest average delivery
+          duration, but its duration increased 19.8%
+          year on year.
+        </li>
+
+        <li>
+          Chicken Taco led overall but recorded the largest
+          declines in orders and revenue.
+        </li>
+      </ul>
+
+      <div class="insight">
+        <strong>Priority actions:</strong>
+        Investigate the 2025 decline, especially from
+        June onwards, and monitor sales and delivery
+        indicators regularly.
+      </div>
+
+    </section>
+
+    <!-- PROJECT OVERVIEW -->
+    <section id="overview">
 
-  <h3>Key Findings</h3>
+      <h2>Project Overview</h2>
 
-  <ul>
-    <li>
-      Across both years, TacoGo recorded 1,000 orders,
-      $6,908.25 in revenue and $1,806.11 in tips.
-    </li>
+      <p>
+        As a Power BI Analyst, I developed an interactive
+        reporting solution to explore orders, sales,
+        revenue, tips and delivery operations across
+        restaurants, years, taco types and months.
+      </p>
 
-    <li>
-      In 2025, orders fell by 56.7%, revenue by 56.4%
-      and tips by 54.4%.
-    </li>
-
-    <li>
-      Every restaurant and taco type recorded year-on-year declines.
-    </li>
-
-    <li>
-      La Vida Taco had the shortest average delivery duration,
-      but its duration increased by 19.8% year on year.
-    </li>
-
-    <li>
-      Chicken Taco led overall, but recorded the largest
-      declines in orders and revenue.
-    </li>
-  </ul>
-
-  <div class="insight">
-    <strong>Central business insight:</strong>
-    Investigate the substantial decline in sales,
-    particularly from June 2025 onwards.
-  </div>
-
-</section>
-
-
-<!-- PROJECT OVERVIEW -->
-<section id="overview">
-
-  <h2>Project Overview</h2>
-
-  <p>
-    As a Power BI Analyst, I developed an interactive reporting
-    solution to explore performance across restaurants, years,
-    taco types, sizes and months.
-  </p>
-
-  <div class="insight">
-    <strong>Business question:</strong>
-    How did sales and delivery performance change between
-    2024 and 2025, and which restaurants, products and periods
-    require further investigation?
-  </div>
-
-</section>
-
-
-<!-- PROJECT SCOPE -->
-<section id="scope">
-
-  <h2>Project Scope</h2>
-
-  <h3>Business Overview</h3>
-
-  <p>
-    Total orders, revenue, tips, average delivery duration
-    and distance, with year-on-year comparisons.
-  </p>
-
-  <h3>Tip and Year-on-Year Trends</h3>
-
-  <p>
-    Monthly tip trends and restaurant-level comparisons.
-  </p>
-
-  <h3>Revenue and Delivery</h3>
-
-  <p>
-    Delivery duration by restaurant, orders by taco size
-    and type, and monthly revenue.
-  </p>
-
-  <h3>Skills Demonstrated</h3>
-
-  <p>
-    Data preparation, modelling, time intelligence,
-    performance monitoring, interactive dashboard design
-    and data storytelling.
-  </p>
-
-</section>
-
-
-<!-- DATA MODELLING -->
-<section id="method">
-
-  <h2>Data Modelling and Analysis</h2>
-
-  <p>
-    The Excel workbook contains FactOrders, DimRestaurant
-    and DimTaco. Relationships connect the fact table to
-    the restaurant and taco dimensions. A dedicated calendar
-    table supports monthly and year-on-year analysis.
-  </p>
-
-</section>
-
-
-<!-- FINDINGS -->
-<section id="findings">
-
-  <h2>Data Analysis and Visualisation</h2>
-
-  <h3>Overall Business Performance</h3>
-
-  <p>
-    Orders fell by 56.7%, revenue by 56.4% and tips by 54.4%
-    in 2025. Average delivery duration improved by 1.0%,
-    while average distance increased by 0.7%.
-  </p>
-
-  <h3>Restaurant Performance</h3>
-
-  <p>
-    Urban Tacos led orders (117) and revenue ($794.50).
-    Grande Tacos led tips ($205.75). El Taco Loco recorded
-    the lowest orders (85), revenue ($574.00) and tips ($152.50).
-    The Taco Stand had the smallest decline in orders (35.9%);
-    Taco Time Express had the largest (68.1%). Taco Fiesta
-    had the largest revenue decline (70.6%).
-  </p>
-
-  <figure>
-    <figcaption>Restaurant Performance</figcaption>
-
-    <img
-      src="https://raw.githubusercontent.com/Rikky101/Tacogo-Delivery-Performance-Dashboard/main/Restaurant_Performance.png"
-      alt="Restaurant performance">
-  </figure>
-
-  <h3>Monthly Revenue and Orders</h3>
-
-  <p>
-    March 2024 led with 72 orders and $502.00.
-    January 2025 led with 60 orders and $386.25,
-    while June recorded only three orders and $25.75.
-  </p>
-
-  <figure>
-    <figcaption>Total Revenue and Orders by Month</figcaption>
-
-    <img
-      src="https://raw.githubusercontent.com/Rikky101/Tacogo-Delivery-Performance-Dashboard/main/Total_Revenue_and_Orders_by_Month.png"
-      alt="Monthly revenue and orders">
-  </figure>
-
-  <h3>Taco Performance</h3>
-
-  <p>
-    Chicken Taco led with 218 orders and $1,553.25 revenue.
-    Beef Taco recorded 182 orders and $1,197.75.
-    Large tacos generated $3,871.00 versus $3,037.25
-    for Regular tacos.
-  </p>
-
-  <figure>
-    <figcaption>Taco Type Distribution</figcaption>
-
-    <img
-      src="https://raw.githubusercontent.com/Rikky101/Tacogo-Delivery-Performance-Dashboard/main/Tacotype_Distribution.png"
-      alt="Taco type distribution">
-  </figure>
-
-  <p>
-    These findings identify areas for investigation
-    but do not establish the causes of the decline.
-  </p>
-
-  <a
-    class="report"
-    href="https://app.powerbi.com/links/j0udf050bL"
-    target="_blank"
-    rel="noopener">
-    Interact with the Power BI Dashboard
-  </a>
-
-</section>
-
-
-<!-- RECOMMENDATIONS -->
-<section id="recommendations">
-
-  <h2>Recommendations</h2>
-
-  <ol>
-    <li>
-      Investigate the 2025 decline, particularly from June onwards.
-    </li>
-
-    <li>
-      Review performance at Taco Fiesta and Taco Time Express
-      and examine practices at The Taco Stand.
-    </li>
-
-    <li>
-      Review delivery duration at La Vida Taco and distance
-      at Taco Time Express.
-    </li>
-
-    <li>
-      Explore targeted promotions during weaker sales periods.
-    </li>
-
-    <li>
-      Review taco type and size preferences to inform menu planning.
-    </li>
-
-    <li>
-      Monitor orders, revenue, tips and delivery indicators regularly.
-    </li>
-  </ol>
-
-</section>
-
-
-<!-- CONCLUSION -->
-<section id="conclusion">
-
-  <h2>Conclusion</h2>
-
-  <p>
-    The dashboard highlights a significant decline in business
-    performance in 2025 and identifies areas requiring
-    further investigation.
-  </p>
-
-  <p>
-    Contact:
-    <a href="mailto:balogunaryke@gmail.com">
-      balogunaryke@gmail.com
-    </a>
-  </p>
-
-</section>
-
-</main>
-
-<footer>
-  TacoGo · Delivery Performance Analytics · 2024–2025
-</footer>
-
-<script>
-document.querySelectorAll('nav a').forEach(a => {
-  a.addEventListener('click', () => {
-
-    document.querySelectorAll('nav a').forEach(x => {
-      x.classList.remove('selected');
-      x.removeAttribute('aria-current');
+      <div class="insight">
+        <strong>Business question:</strong>
+        How did sales and delivery performance change
+        between 2024 and 2025, and which restaurants,
+        products and periods require further investigation?
+      </div>
+
+    </section>
+
+    <!-- PROJECT SCOPE -->
+    <section id="scope">
+
+      <h2>Project Scope</h2>
+
+      <h3>Business Overview</h3>
+
+      <p>
+        Total orders, revenue, tips, average delivery
+        duration and distance, with year-on-year comparisons;
+        taco distribution, top six restaurants and monthly
+        orders.
+      </p>
+
+      <h3>Tip and YoY Trends</h3>
+
+      <p>
+        Monthly tips and restaurant-level comparisons
+        of revenue, tips, orders, duration and distance.
+      </p>
+
+      <h3>Revenue and Delivery</h3>
+
+      <p>
+        Delivery duration by restaurant, orders by taco
+        size and type, and monthly revenue. Slicers allow
+        exploration by restaurant, year and taco type.
+      </p>
+
+      <h3>Skills Demonstrated</h3>
+
+      <p>
+        Data preparation, modelling, time intelligence,
+        performance monitoring, interactive dashboard
+        design and communication of insights.
+      </p>
+
+    </section>
+
+    <!-- DATA MODELLING -->
+    <section id="method">
+
+      <h2>Data Modelling and Analysis</h2>
+
+      <p>
+        The Excel workbook contains FactOrders,
+        DimRestaurant and DimTaco. Relationships connect
+        the fact table to the restaurant and taco dimensions.
+        A dedicated calendar table supports date-based
+        analysis and filtering.
+      </p>
+
+      <p>
+        The dashboard uses KPI cards, donut charts,
+        bar charts, column charts, a line chart and
+        a year-on-year comparison table.
+      </p>
+
+    </section>
+
+    <!-- FINDINGS -->
+    <section id="findings">
+
+      <h2>Data Analysis and Visualisation</h2>
+
+      <h3>Overall Business Performance</h3>
+
+      <p>
+        Orders fell by 56.7%, revenue by 56.4% and
+        tips by 54.4% in 2025. Average delivery
+        duration improved by 1.0%, while average
+        distance increased by 0.7%.
+      </p>
+
+      <h3>Restaurant Performance</h3>
+
+      <p>
+        Urban Tacos led orders (117) and revenue
+        ($794.50). Grande Tacos led tips ($205.75).
+        El Taco Loco recorded the lowest orders (85),
+        revenue ($574.00) and tips ($152.50).
+      </p>
+
+      <p>
+        La Vida Taco had the shortest average delivery
+        duration (47.05 minutes) and The Taco Stand
+        the longest (53.56 minutes). These differences
+        do not establish efficiency on their own.
+      </p>
+
+      <p>
+        The Taco Stand had the smallest declines in
+        orders (35.9%), revenue (32.6%) and tips
+        (32.8%). Taco Time Express had the largest
+        order decline (68.1%); Taco Fiesta had the
+        largest revenue (70.6%) and tips (70.2%)
+        declines.
+      </p>
+
+      <p>
+        La Vida Taco had the largest duration increase
+        (19.8%), and Taco Time Express the largest
+        distance increase (14.0%).
+      </p>
+
+      <figure>
+        <img
+          src="https://raw.githubusercontent.com/Rikky101/Tacogo-Delivery-Performance-Dashboard/main/Restaurant_Performance.png"
+          alt="Restaurant Performance"
+          loading="lazy">
+        <figcaption>Restaurant Performance</figcaption>
+      </figure>
+
+      <h3>Monthly Revenue and Orders</h3>
+
+      <p>
+        March 2024 led with 72 orders and $502.00;
+        February had 44 orders and $310.25.
+        January 2025 led with 60 orders and $386.25,
+        while June recorded three orders and $25.75.
+      </p>
+
+      <figure>
+        <img
+          src="https://raw.githubusercontent.com/Arryke/Tacogo-Delivery-Performance-Dashboard/main/Total%20Orders%20%26%20revenue%20by%20Month.png"
+          alt="Total Orders and Revenue by Month"
+          loading="lazy">
+        <figcaption>
+          Total Orders and Revenue by Month
+        </figcaption>
+      </figure>
+
+      <h3>Taco Performance</h3>
+
+      <p>
+        Chicken Taco led with 218 orders, $1,553.25
+        revenue and $412.14 tips. Beef Taco recorded
+        182 orders, $1,197.75 revenue and $309.83 tips.
+      </p>
+
+      <p>
+        Chicken Taco had the largest declines in orders
+        (60.3%) and revenue (60.4%); Beef Taco had the
+        smallest declines in orders (49.6%) and revenue
+        (46.0%).
+      </p>
+
+      <p>
+        Large tacos generated $3,871.00 versus
+        $3,037.25 for Regular tacos despite slightly
+        fewer orders.
+      </p>
+
+      <figure>
+        <img
+          src="https://raw.githubusercontent.com/Arryke/Tacogo-Delivery-Performance-Dashboard/main/Taco%20type%20Distribution%20by%20Orders.png"
+          alt="Taco Type Distribution by Orders"
+          loading="lazy">
+        <figcaption>
+          Taco Type Distribution by Orders
+        </figcaption>
+      </figure>
+
+      <!-- Second report download button -->
+      <a
+        class="btn"
+        href="Tacogo%20Project.pbix"
+        download="Tacogo Project.pbix">
+        Download Power BI Report
+      </a>
+
+    </section>
+
+    <!-- RECOMMENDATIONS -->
+    <section id="recommendations">
+
+      <h2>Recommendations</h2>
+
+      <ol>
+        <li>
+          Investigate the 2025 decline, especially from
+          June onwards, and review sales strategies
+          and customer engagement.
+        </li>
+
+        <li>
+          Review weaker performance at Taco Fiesta
+          and Taco Time Express and examine practices
+          at The Taco Stand.
+        </li>
+
+        <li>
+          Review delivery processes at La Vida Taco
+          and investigate increased distance at
+          Taco Time Express.
+        </li>
+
+        <li>
+          Explore targeted promotions during weaker
+          sales periods.
+        </li>
+
+        <li>
+          Review taco type and size preferences to
+          inform menu planning, pricing and inventory.
+        </li>
+
+        <li>
+          Monitor orders, revenue, tips and delivery
+          indicators regularly.
+        </li>
+      </ol>
+
+    </section>
+
+    <!-- CONCLUSION -->
+    <section id="conclusion">
+
+      <h2>Conclusion</h2>
+
+      <p>
+        The dashboard provides an overview of TacoGo’s
+        order, delivery and sales performance across
+        two years. The significant decline in 2025
+        identifies areas for further investigation
+        and supports more informed business discussions.
+      </p>
+
+      <p>
+        Contact:
+        <a href="mailto:balogunaryke@gmail.com">
+          balogunaryke@gmail.com
+        </a>
+      </p>
+
+    </section>
+
+  </main>
+
+  <footer>
+    TacoGo · Delivery Performance Analytics · 2024–2025
+  </footer>
+
+  <script>
+    document.querySelectorAll('nav a').forEach(a => {
+      a.addEventListener('click', () => {
+        document.querySelectorAll('nav a').forEach(x => {
+          x.classList.remove('selected');
+          x.removeAttribute('aria-current');
+        });
+
+        a.classList.add('selected');
+        a.setAttribute('aria-current', 'location');
+      });
     });
-
-    a.classList.add('selected');
-    a.setAttribute('aria-current', 'location');
-
-  });
-});
-</script>
+  </script>
 
 </body>
 </html>
